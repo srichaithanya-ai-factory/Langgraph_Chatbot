@@ -1,0 +1,6 @@
+env/
+.env
+__pycache__
+chatbot.db
+chatbot.db-wal
+chatbot.db-shm
